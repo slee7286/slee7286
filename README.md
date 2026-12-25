@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/slee7286">GitHub</a> •
   <a href="https://www.linkedin.com/in/siheon-lee/">LinkedIn</a> •
-  <a href="#experience">Experience</a> •
+  <a href="#work-experience">Work Experience</a> •
   <a href="#selected-work">Selected Work</a> •
   <a href="#coursework">Coursework</a>
 </p>
@@ -18,62 +18,66 @@
 
 ## About
 
-I'm studying for a BSc in Economics, Finance and Data Science at Imperial College London (2025–2028). I work at the intersection of machine learning, optimisation, data infrastructure, and production software engineering.
+I'm in the second year of my BSc in Economics, Finance and Data Science at **Imperial College London** (2025–2028). I'm particularly interested in AI infrastructure, industrial machine learning and quantitative engineering.
 
-- President of Imperial College London's Economics, Finance & Data Science Society
-- Google Student Ambassador (selected from over 300,000 applicants globally)
-- Selected for Y Combinator's Paris Startup School 2026 (400 selected from 4,000+ applicants)
-- Particularly interested in AI infrastructure, industrial ML, retrieval and knowledge systems, quantitative engineering, and reliable agentic software
+- President of Imperial's [Economics, Finance & Data Science Society](https://imperial-efds.com/) and Vice President of the Data Science Society
+- Completed Stanford's **AI Professional Program** on a full scholarship, studying machine learning, natural language processing and reinforcement learning
+- Selected for **Y Combinator's Paris Startup School 2026** as one of 400 participants from over 4,000 applicants
+- Outside engineering, I play piano, run, go caving and volunteer
 
-Much of my recent company work is in private repositories. My public work spans Python services, PostgreSQL/Supabase platforms, retrieval and model systems, Next.js applications, optimisation, reinforcement learning, quantitative trading infrastructure, and systems tooling.
+## Work Experience
 
-## What I'm Building Now
-
-- A local-first AI software factory for sandboxed coding-agent campaigns, independent verification, and controlled promotion to commits and pull requests
-- Multi-source institutional-memory platforms with versioned ingestion, provenance, hybrid retrieval, citations, and permission-aware access
-- Multi-task NLP tagging and efficient inference systems, including transformer fine-tuning and ONNX deployment
-- Reliable automation with explicit boundaries, human approval gates, strong tests, and recoverable execution
-
-## Experience
-
-- **Deep.Meta — Reinforcement Learning Engineer Intern (Jul–Sep 2026):** Supporting development and evaluation of reinforcement learning and machine learning (ML) models for steel manufacturing optimization, with a focus on predictive systems, industrial time-series data, and digital-twin applications.
-- **Really Good Culture — Full-Stack Engineer Intern (Jul–Oct 2026):** Improving ETL pipelines, supporting agentic orchestration products and dashboard development by building user-facing features, and contributing to multi-layer intelligence integrations across retail, brand, and macro/micro signals.
-- **EduNova — Software Engineer Intern (Jun–Aug 2026):** Improved lesson history navigation by building filters in TypeScript/Next.js, synchronizing tables, summary widgets, and empty states. Automated contract generation with a LaTeX pipeline integrating PDF compilation, uploads, email delivery, progress updates, and testing
+- **Google — Student Ambassador (May 2026–present)** · Selected from over 300,000 applicants worldwide. I introduce students to Google technologies through campus events and Imperial's Google Developer Group.
+- **[Flux Search](https://fluxsearch.io/) — Co-Founder & Head of Technology (Jul 2026–present)** · I lead engineering at Flux, which joined the NVIDIA Inception Programme. Our [search service](https://github.com/slee7286/flux-knowledge-base) combines keyword and vector search across Slack, Linear, GitHub and Attio. The [agent](https://github.com/slee7286/flux-agent) cites the original sources behind each answer.
+- **Deep.Meta — Reinforcement Learning Engineer Intern (Jul–Sep 2026)** · Optimised a CP-SAT planner for steel rolling, cutting yield loss by **32%** and saving an estimated **£383,000 per month** in material costs. My XGBoost detector reduced false positives by **97%** (78 to 2) in testing.
+- **Really Good Culture — Full-Stack Engineer Intern (Jul–Oct 2026)** · Built an XGBoost pipeline for retail forecasting across 20 data feeds. It reduced mean absolute error by **41%** against a last-value baseline and tripled median lead time.
+- **EduNova — Software Engineer Intern (Jun–Aug 2026)** · Built lesson history filters with TypeScript and Next.js. Automated contract generation from LaTeX compilation through email delivery.
 
 ## Selected Work
 
-- **[EFDS Knowledge Platform](https://github.com/slee7286/efds-knowledge-base)** — An end-to-end institutional-memory and AI platform for Imperial's EFDS Society: multi-source ingestion, PostgreSQL/Supabase, schema migrations, provenance, hybrid retrieval, embeddings, row-level security, a FastAPI agent service, streamed cited responses, and a Next.js/TypeScript application. Related repos: [agent](https://github.com/slee7286/efds-agent) · [site](https://github.com/slee7286/efds-site).
-- **[Startup Knowledge Base](https://github.com/slee7286/flux-knowledge-base)** — A multi-source knowledge system ingesting Slack, Linear, GitHub, Attio, files, and structured records into versioned PostgreSQL documents and retrieval units, with embeddings, hybrid search, provenance, an HTTP API, and MCP access.
-- **[codex-autoapprover](https://github.com/slee7286/codex-autoapprover)** — A security-conscious Rust launcher for structured Codex CLI permission hooks, with child-local arming, exact compatibility gating, fail-closed behaviour, protocol tests, threat modelling, and isolated verification.
-- **[Model-to-Market Trading Bot](https://github.com/slee7286/model-to-market-the-quantitative-hack-2026)** — A dry-run-first MT5 FX/crypto system with typed configuration, market-data collection, deterministic features, offline backtesting, pre-trade risk controls, SQLite storage, reconciliation, analytics, and guarded live execution.
-- **[Mini-GPT with Rotary Embeddings](https://github.com/slee7286/XCS224N-Work/tree/main/XCS224N%20A5/src/submission)** — Built and pretrained a compact GPT on a Wikipedia corpus using rotary positional embeddings, improving benchmark performance by 2.3× over the standard positional-embedding baseline.
-- **[Rocket State Estimation](https://github.com/icl-rocketry/State-Estimator-Simulink/tree/19_state_EKF)** — Modelled a 19-state Kalman-filter estimator in MATLAB/Simulink, fusing LiDAR, GPS, RTK, IMU, barometer, and magnetometer data for real-time flight-state estimation.
-- **[MetaTrader 5 Algorithmic Trading Platform](https://github.com/slee7286/model-to-market-the-quantitative-hack-2026)** — A Model to Market 2026 Hackathon finalist: an end-to-end Python platform integrating live FX and cryptocurrency data, signal generation, backtesting, risk validation, and guarded live execution. Its volatility-managed momentum strategy uses ATR-based exits, spread and slippage guards, portfolio exposure limits, drawdown controls, SQLite-backed evaluation, and a fully auditable execution pipeline.
-- **[Retail Intelligence Dashboard](https://github.com/slee7286/retail-dashboard-project)** — A retail analytics platform that transforms 130 consumer transcripts and product metadata into interactive, evidence-backed insights, with deterministic signal extraction and positioning-gap analysis across consumer voice, products, pricing, and brand context.
+### Hackathon Builds and Rocketry
+
+- **[Model to Market — The Quantitative Hack 2026](https://github.com/slee7286/model-to-market-the-quantitative-hack-2026)** · **Finalist.** Built a volatility-managed momentum strategy for FX and crypto with backtesting, exposure limits and live execution in MetaTrader 5.
+- **[Speech-Therapy.ai — HackEurope 2026](https://github.com/slee7286/hackeurope2026)** · **Winner, Avelios Medical Best AI-Powered Healthcare Solution.** Our app turns a short conversation into personalised speech exercises in a familiar accent for people with post-stroke aphasia.
+- **[Rocket State Estimation — Imperial College London Rocketry](https://github.com/icl-rocketry/State-Estimator-Simulink/tree/19_state_EKF)** · Developed a 19-state extended Kalman filter in MATLAB and Simulink. It combines seven sensor inputs to estimate flight state in real time. I validated the estimates against a physics model for EuRoC 2026.
+- **[Flareify — ETH Oxford 2026](https://github.com/slee7286/eth-oxford-26-submission)** · Built a prototype for trading gas futures and hedging stablecoin depegs on Flare Coston2. It combines Solidity contracts, a Next.js frontend and price oracles written in Python and Node.js.
+
+### Systems and Infrastructure
+
+- **[Apache DataFusion Lab](https://github.com/slee7286/datafusion-lab)** · Traced a `FIRST_VALUE` overflow to dictionary keys assigned by row position and tested a local fix on **70,000 groups**. In a [Rust benchmark](https://github.com/slee7286/datafusion-lab/blob/main/16550/packing-probe/results.csv) with 8,192 rows and three distinct strings, packing cut output buffer capacity from 224 to 37 KiB but increased conversion time from 43 to 104 µs.
+- **[Hutter Prize Lossless Compression Research](https://github.com/slee7286/hutter-prize)** · Cut the combined size of the compressor and self-extracting archive by [**104,104 bytes**](https://github.com/slee7286/hutter-prize/blob/main/research/experiments/README.md) compared with my first local build, including [52,022 bytes from encoding transformer weights](https://github.com/slee7286/hutter-prize/blob/main/research/experiments/transformer-weight-integration-result.md). Both builds reused the same compressed Wikipedia data. I haven't yet verified a full compression and decompression run.
+- **[Software Factory](https://github.com/slee7286/software-factory)** · Built a Python harness that runs coding agents in isolated Docker containers. An [independent verifier](https://github.com/slee7286/software-factory/blob/main/src/software_factory/verification.py) applies each patch to a clean Git worktree and runs its own checks. The [SWE-bench Verified adapter](https://github.com/slee7286/software-factory/blob/main/src/software_factory/swebench.py) keeps reference solutions hidden from the agent.
 
 ### Machine Learning and Quantitative Research
 
-- **[Mini-GPT with Rotary Embeddings](https://github.com/slee7286/XCS224N-Work/tree/main/XCS224N%20A5/src/submission)** — Developed and pretrained a compact GPT inspired by minGPT on a Wikipedia corpus, using rotary positional embeddings to improve benchmark performance by 2.3× over the basic positional-embedding baseline.
-- **[Rocket State Estimation](https://github.com/icl-rocketry/State-Estimator-Simulink/tree/19_state_EKF)** — Modelled a 19-state Extended Kalman Filter in MATLAB/Simulink, fusing seven sensor inputs for real-time flight-state estimation and validating it against a physics reference model.
-- **[Cherokee–English Seq2Seq NMT](https://github.com/slee7286/XCS224N-Work/tree/main/XCS224N%20A4/src)** — Designed a neural translation system with a bidirectional LSTM encoder and unidirectional decoder, achieving a BLEU score of 11.77 on an extremely low-resource Bible corpus.
-- **[MuJoCo Physics Simulations](https://github.com/slee7286/XCS234-Work/tree/main/XCS234-A3/src/submission)** — Applied REINFORCE policy gradients with variance reduction to continuous-control tasks including hopping, running, and inverted-pendulum stabilisation.
-- **[Warfarin Dosage Bandit Algorithms](https://github.com/slee7286/XCS234-Work/tree/main/XCS234-A5/src)** — Implemented and compared pharmacogenetic, clinical, and fixed-dose strategies using LinUCB, epsilon-greedy, Thompson Sampling, and other multi-armed bandit algorithms.
+- **[Mini-GPT with Rotary Embeddings](https://github.com/slee7286/XCS224N-Work/tree/main/XCS224N%20A5/src/submission)** · Pretrained a compact GPT on Wikipedia. Rotary embeddings improved benchmark performance by **2.3×** over the basic positional embeddings.
+- **[EFDS AI Knowledge & Operations Platform](https://github.com/slee7286/efds-knowledge-base)** · Built the [Next.js website](https://github.com/slee7286/efds-site), committee task board and [FastAPI assistant](https://github.com/slee7286/efds-agent) as our society grew from 300 to 800 members. The assistant searches **2,200+ messages and documents**, streams answers with citations and uses PostgreSQL row-level security to control access.
+- **[Cherokee–English Neural Translation](https://github.com/slee7286/XCS224N-Work/tree/main/XCS224N%20A4/src)** · Trained a sequence-to-sequence model with a bidirectional LSTM encoder, achieving **11.77 BLEU** on a parallel Bible corpus.
+- **[MuJoCo Physics Simulations](https://github.com/slee7286/XCS234-Work/tree/main/XCS234-A3/src/submission)** · Applied REINFORCE with variance reduction to hopping, running and inverted-pendulum control.
+- **[Warfarin Dosage Bandits](https://github.com/slee7286/XCS234-Work/tree/main/XCS234-A5/src)** · Compared fixed-dose, clinical and pharmacogenetic dosing strategies and implemented LinUCB, epsilon-greedy and Thompson sampling.
 
-### Hackathon Builds
+### Other Projects
 
-- **[Flareify — ETH Oxford 2026](https://github.com/slee7286/eth-oxford-26-submission)** — Developed a decentralised derivatives platform on Flare Coston2 supporting leveraged gas futures and stablecoin depeg protection, using Solidity contracts, a Next.js frontend, and Python/Node.js oracle infrastructure. Solana engineers later invited the team to continue pursuing the project through Superteam Ireland.
-- **[Speech-Therapy.ai — HackEurope 2026](https://github.com/slee7286/hackeurope2026)** — Built an agentic, voice-first speech and language therapy application for people with stroke-induced aphasia, delivering accent-aware, personalised exercises through LLM orchestration, speech recognition, voice generation, and voice cloning.
+- **[QRT Coding Challenge](https://github.com/slee7286/qrt-c3-26-submissions)** · Reconstructs fragmented pages and solves Masyu and word search puzzles.
+- **[Optibook Replay](https://github.com/slee7286/optiver-coding-challenge-26)** · Compares momentum and microprice signals after spreads and trading costs.
+- **[Poker Simulator](https://github.com/slee7286/efds-y1-challenge-poker-sim)** · Simulates Texas Hold'em hands to test whether pre-flop aggression predicts wins.
+- **[Retail Intelligence Dashboard](https://github.com/slee7286/retail-dashboard-project)** · Compares 130 consumer transcripts with product claims and pricing.
+- **[EFDS Recruiting](https://github.com/slee7286/efds-recruiting)** · Tracks public vacancies and keeps personal application data local.
+- **[Module Knowledge](https://github.com/slee7286/module-knowledge)** · Compiles lectures and tutorials into LaTeX study notes with source citations.
+- **[codex-autoapprover](https://github.com/slee7286/codex-autoapprover)** · Experimental Rust launcher for testing session-specific Codex CLI permission hooks.
+- **[GeminiFit](https://github.com/slee7286/Reply_Imperial25)** · React workout planner with live voice coaching and personalised training plans.
 
 ## Coursework
 
 | Programme | Selected work |
 |---|---|
-| [Stanford: Machine Learning](https://github.com/slee7286/XCS229-Work) | Statistical learning, classification, neural networks, ICA, and applied ML implementations |
-| [Stanford: NLP with Deep Learning](https://github.com/slee7286/XCS224N-Work) | Word vectors, sequence models, neural machine translation, attention, and language modelling |
-| [Stanford: Reinforcement Learning](https://github.com/slee7286/XCS234-Work) | MDPs, policy gradients, continuous control, exploration, and contextual bandits |
-| [Imperial: EFDS Year 1](https://github.com/slee7286/Module_Work_Y1) | Mathematical Foundations, Probability and Statistics, Data Structures and Algorithms, Introduction to Data Science, and Economics and Finance |
+| [Imperial — EFDS Year 2](https://github.com/slee7286/Module_Work_Y2) | Machine Learning, Econometrics 1, Microeconomics 2, Corporate Finance and Capital Markets |
+| [Imperial — EFDS Year 1](https://github.com/slee7286/Module_Work_Y1) | Mathematical Foundations, Probability and Statistics, Data Structures and Algorithms, Introduction to Data Science, Economics and Finance |
+| [Stanford — Machine Learning](https://github.com/slee7286/XCS229-Work) | Statistical learning, classification, neural networks and independent component analysis |
+| [Stanford — NLP with Deep Learning](https://github.com/slee7286/XCS224N-Work) | Word vectors, sequence models, translation, attention and language modelling |
+| [Stanford — Reinforcement Learning](https://github.com/slee7286/XCS234-Work) | Markov decision processes, policy gradients, continuous control, exploration and contextual bandits |
 
-These repositories contain implementations, experiments, reports, and LaTeX notes from Imperial and the Stanford AI Professional Program.
+These repositories contain implementations, experiments, reports and LaTeX notes from Imperial and the Stanford AI Professional Program.
 
 ## Tech
 
