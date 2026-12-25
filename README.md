@@ -23,14 +23,7 @@ I'm in the second year of my BSc in Economics, Finance and Data Science at **Imp
 - President of Imperial's [Economics, Finance & Data Science Society](https://imperial-efds.com/) and Vice President of the Data Science Society
 - Completed Stanford's **AI Professional Program** on a full scholarship, studying machine learning, natural language processing and reinforcement learning
 - Selected for **Y Combinator's Paris Startup School 2026** as one of 400 participants from over 4,000 applicants
-- Outside engineering, I play piano, run, go caving and volunteer with Open Age
-
-## What I'm Building Now
-
-- Search tools that trace engineering decisions back to the original messages, issues and pull requests
-- A local software factory that runs coding agents in parallel and checks their patches independently
-- Experiments in lossless compression, from encoding transformer weights to shrinking the compressor itself
-- A [machine learning research environment](https://github.com/slee7286/AI-research) for checking proofs in optimisation and statistical learning theory with Lean 4
+- Outside engineering, I play piano, run, go caving and volunteer
 
 ## Work Experience
 
